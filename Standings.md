@@ -1,3 +1,5 @@
+Current standings based on matches played between 2014-08-21 and 2014-11-11.
+
 Position | Team | Rating
 --- | --- | ---
 1 | fnatic | **1916**
