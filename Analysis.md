@@ -1,0 +1,2 @@
+  - fnatic is, statistically, the best team in the world.
+    - the difference between fnatic's rating and the second-best team's is about the same as the difference between second place and 10th.
