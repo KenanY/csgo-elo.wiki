@@ -1,3 +1,3 @@
 ## [[Standings]]
-
-## [[Analysis]]
+  - [[Analysis]]
+  - [[Distribution of Elo ratings]]
