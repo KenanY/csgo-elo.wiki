@@ -4,3 +4,4 @@ The following matches, for who knows what reason, have no date associated with t
 
   - [iBUYPOWER vs SapphireKelownaDotCom](http://www.gosugamers.net/counterstrike/tournaments/4452-esea-season-17-na-league-play/matches/51752-ibuypower-vs-sapphirekelownadotcom)
   - [VexX Gaming eSports vs Make War Not Love](http://www.gosugamers.net/counterstrike/tournaments/4397-cevo-professional-season-5-regular-season/1152-round-robin/4398-round-robin/matches/51131-vexx-gaming-esports-vs-make-war-not-love)
+  - [SapphireKelownaDotCom vs LunatiK eSports](http://www.gosugamers.net/counterstrike/tournaments/4397-cevo-professional-season-5-regular-season/1152-round-robin/4398-round-robin/matches/51133-sapphirekelownadotcom-vs-lunatik-esports)
