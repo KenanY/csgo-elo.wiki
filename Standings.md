@@ -1,45 +1,45 @@
-Current standings based on matches played between 2014-06-14 and 2014-11-12.
+Current standings based on matches played between 2014-06-14 and 2014-11-14.
 
 Position | Team | Rating
 --- | --- | ---
 1 | fnatic | **1983**
 2 | Team LDLC | **1838**
-3 | Virtus.Pro.CS | **1738**
-4 | Team Dignitas.CS | **1735**
-5 | iBUYPOWER | **1734**
-6 | Natus Vincere | **1732**
-7 | Titan.CS | **1708**
+3 | mousesports.CS | **1751**
+4 | Virtus.Pro.CS | **1742**
+5 | Team Dignitas.CS | **1735**
+6 | iBUYPOWER | **1734**
+7 | Natus Vincere | **1732**
 8 | Cloud9.CS | **1706**
-9 | mousesports.CS | **1698**
+9 | Titan.CS | **1662**
 10 | HellRaisers | **1656**
 11 | Ninjas in Pyjamas | **1628**
 12 | France.CS | **1625**
 13 | Planetkey Dynamics | **1622**
-14 | PENTA Sports | **1619**
-15 | Denmark.CS | **1612**
-16 | United Estonia | **1611**
-17 | ESC Gaming | **1609**
-18 | 3DMAX Female | **1584**
-19 | Asus CyberZone | **1582**
-20 | Sweden.CS | **1581**
-21 | Mythic | **1578**
+14 | Denmark.CS | **1612**
+15 | United Estonia | **1611**
+16 | ESC Gaming | **1609**
+17 | xile | **1604**
+18 | PENTA Sports | **1597**
+19 | 3DMAX Female | **1584**
+20 | Asus CyberZone | **1582**
+21 | Sweden.CS | **1581**
 22 | Finland.CS | **1572**
 23 | myRevenge | **1572**
 24 | SK Gaming | **1565**
 25 | 97club | **1564**
 26 | Netherlands.CS | **1562**
-27 | xile | **1561**
-28 | Exertus | **1560**
-29 | k1ck eSports Club | **1558**
-30 | Netcode | **1553**
-31 | Mobility Gaming | **1545**
-32 | CPH Wolves | **1543**
-33 | Gplay | **1542**
-34 | 3DMAX.CS | **1541**
-35 | Mercenary | **1541**
-36 | compLexity Gaming | **1538**
-37 | Denial eSports | **1537**
-38 | AliGon | **1536**
+27 | Exertus | **1560**
+28 | k1ck eSports Club | **1558**
+29 | Netcode | **1553**
+30 | Mobility Gaming | **1545**
+31 | CPH Wolves | **1543**
+32 | Gplay | **1542**
+33 | 3DMAX.CS | **1541**
+34 | Mercenary | **1541**
+35 | compLexity Gaming | **1538**
+36 | Denial eSports | **1537**
+37 | AliGon | **1536**
+38 | Mythic | **1535**
 39 | ACES | **1535**
 40 | Vexstar | **1534**
 41 | 4andahalfmen | **1534**
@@ -70,26 +70,26 @@ Position | Team | Rating
 66 | Rasta.B2G | **1499**
 67 | Lemondogs CS | **1498**
 68 | UnWanted | **1497**
-69 | PB | **1495**
-70 | ESG! | **1494**
-71 | Team Menace.fi | **1493**
-72 | BLUEJAYS | **1491**
-73 | dAT team | **1491**
-74 | Adapt | **1490**
-75 | Team Karma | **1490**
-76 | EnRo GRIFFINS | **1490**
-77 | Team Infused.CS | **1490**
-78 | TOOMUCHVIDEOGAMES | **1490**
-79 | Publiclir.se | **1490**
-80 | Isak eSports | **1489**
-81 | you stay classy | **1489**
-82 | Serbia.CS | **1488**
-83 | Team Russia.CS | **1488**
-84 | AlienTech | **1487**
-85 | AMNESIA | **1487**
-86 | Justus Pro | **1487**
-87 | webSPELL | **1486**
-88 | London Conspiracy.CS | **1486**
+69 | London Conspiracy.CS | **1497**
+70 | PB | **1495**
+71 | ESG! | **1494**
+72 | Team Menace.fi | **1493**
+73 | BLUEJAYS | **1491**
+74 | dAT team | **1491**
+75 | Adapt | **1490**
+76 | Team Karma | **1490**
+77 | EnRo GRIFFINS | **1490**
+78 | Team Infused.CS | **1490**
+79 | TOOMUCHVIDEOGAMES | **1490**
+80 | Publiclir.se | **1490**
+81 | Isak eSports | **1489**
+82 | you stay classy | **1489**
+83 | Serbia.CS | **1488**
+84 | Team Russia.CS | **1488**
+85 | AlienTech | **1487**
+86 | AMNESIA | **1487**
+87 | Justus Pro | **1487**
+88 | webSPELL | **1486**
 89 | team.CS | **1485**
 90 | Dobry&Gaming | **1485**
 91 | HEAT | **1484**
