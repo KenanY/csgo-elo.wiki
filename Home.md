@@ -1,4 +1,5 @@
 ## [[Standings]]
   - [[Analysis]]
+  - [[Complete History]]
   - [[Distribution of Elo ratings]]
   - [[Excluded Matches]]
