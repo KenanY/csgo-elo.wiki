@@ -1,1 +1,1 @@
-[![](https://cdn.mediacru.sh/GhH8AoZnhrsM.png)](https://plot.ly/~kenany/6/distribution-of-elo-ratings-of-competitive-csgo-teams/)
+[![](https://cdn.mediacru.sh/TXJbc3F41xCc.png)](https://plot.ly/~kenany/6/distribution-of-elo-ratings-of-competitive-csgo-teams/)
