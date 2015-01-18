@@ -1,273 +1,279 @@
-Current standings based on matches played between 2014-06-14 and 2015-01-3.
+Current standings based on matches played between 2014-06-14 and 2015-01-17.
 
 Position | Team | Rating
 --- | --- | ---
 1 | fnatic | **2113**
 2 | Team LDLC | **2061**
-3 | Team Dignitas | **2003**
-4 | Virtus.Pro | **1991**
-5 | Ninjas in Pyjamas | **1829**
-6 | iBUYPOWER | **1824**
-7 | Natus Vincere | **1817**
+3 | Team Dignitas | **1947**
+4 | Virtus.Pro | **1930**
+5 | Ninjas in Pyjamas | **1915**
+6 | Natus Vincere | **1861**
+7 | iBUYPOWER | **1824**
 8 | HellRaisers | **1767**
 9 | France.CS | **1765**
-10 | mouseSpaz | **1733**
-11 | CPH Wolves | **1726**
-12 | PENTA Sports | **1711**
-13 | United Estonia | **1696**
-14 | Titan.CS | **1680**
-15 | Cloud9 | **1679**
+10 | CPH Wolves | **1726**
+11 | Cloud9 | **1718**
+12 | Titan.CS | **1708**
+13 | ESC Gaming | **1701**
+14 | United Estonia | **1696**
+15 | mouseSpaz | **1690**
 16 | Gplay | **1678**
 17 | Torqued | **1676**
 18 | dAT team | **1675**
 19 | Denmark.CS | **1668**
-20 | Sweden.CS | **1661**
-21 | Reason Gaming CS | **1653**
-22 | xile | **1641**
-23 | ESC Gaming | **1641**
+20 | Team Orbit | **1661**
+21 | Sweden.CS | **1661**
+22 | Reason Gaming CS | **1653**
+23 | xile | **1641**
 24 | gBots | **1626**
-25 | mousesports.CS | **1624**
-26 | SK Gaming | **1619**
-27 | Poland.CS | **1616**
-28 | Team Orbit | **1614**
-29 | Netherlands.CS | **1610**
-30 | Exertus | **1605**
-31 | Netcode | **1604**
-32 | 3DMAX Female | **1597**
-33 | Mercenary | **1586**
-34 | Asus CyberZone | **1584**
-35 | Planetkey Dynamics | **1582**
-36 | GEDUKT | **1578**
-37 | Mobility Gaming | **1575**
-38 | BLUEJAYS | **1573**
-39 | 420BlazeIT | **1572**
-40 | Russia.CS | **1570**
-41 | HyperShots | **1570**
-42 | ENCORE | **1569**
-43 | myRevenge | **1564**
-44 | Bad Monkey Gaming Female | **1561**
-45 | Denial eSports | **1559**
-46 | aimface | **1556**
-47 | Clutchit.org | **1555**
-48 | London Conspiracy Female | **1554**
-49 | Epsilon | **1554**
-50 | Check6 | **1550**
-51 | k1ck eSports Club | **1550**
-52 | mTw 2008 | **1549**
-53 | Piter | **1544**
+25 | SK Gaming | **1619**
+26 | Poland.CS | **1616**
+27 | Netherlands.CS | **1610**
+28 | PENTA Sports | **1609**
+29 | Exertus | **1605**
+30 | Netcode | **1604**
+31 | Bad Monkey Gaming Female | **1602**
+32 | GX | **1598**
+33 | 3DMAX Female | **1597**
+34 | myXMG Female | **1586**
+35 | Mercenary | **1586**
+36 | Asus CyberZone | **1584**
+37 | Planetkey Dynamics | **1582**
+38 | mousesports.CS | **1582**
+39 | GEDUKT | **1578**
+40 | Piter | **1578**
+41 | Mobility Gaming | **1575**
+42 | BLUEJAYS | **1573**
+43 | 420BlazeIT | **1572**
+44 | Russia.CS | **1570**
+45 | HyperShots | **1570**
+46 | ENCORE | **1569**
+47 | myRevenge | **1564**
+48 | Denial eSports | **1559**
+49 | aimface | **1556**
+50 | Clutchit.org | **1555**
+51 | Check6 | **1550**
+52 | k1ck eSports Club | **1550**
+53 | mTw 2008 | **1549**
 54 | Jesuss Christ | **1542**
 55 | Finland.CS | **1541**
-56 | ACES | **1539**
-57 | WOOSAH | **1536**
-58 | ESG! | **1534**
-59 | myXMG Female | **1533**
-60 | Mousecontrol Female | **1529**
+56 | Imaginary Gaming Female | **1540**
+57 | Flipsid3 Tactics | **1540**
+58 | ACES | **1539**
+59 | WOOSAH | **1536**
+60 | ESG! | **1534**
 61 | OveR Gaming | **1528**
-62 | Enigma Gaming | **1526**
-63 | VOLGARE | **1525**
-64 | No Problem! | **1525**
-65 | Ziomki | **1525**
-66 | Aware Gaming | **1525**
-67 | Nothing Personal | **1523**
-68 | Justus Pro | **1523**
-69 | Vination eSports | **1521**
-70 | Team Infused.CS | **1521**
-71 | All-Stars Europe | **1521**
-72 | Outbreak | **1520**
-73 | Girls Generation | **1519**
-74 | 1sh0t | **1519**
-75 | Slovakia.CS | **1515**
-76 | Adapt | **1514**
-77 | Lemondogs CS | **1514**
-78 | Comeback | **1510**
-79 | Black Ravens Ltd | **1510**
-80 | orKs eSports | **1507**
-81 | AlienTech | **1505**
-82 | Recursive eSports | **1505**
-83 | AMNESIA | **1502**
-84 | Ubinited | **1500**
-85 | x6tence | **1499**
-86 | Ukraine.CS | **1499**
-87 | 4andahalfmen | **1499**
-88 | UnWanted | **1498**
-89 | Team Menace.fi | **1498**
-90 | BZSX | **1497**
-91 | DEMGUNZ | **1497**
-92 | ArenaLeague | **1497**
-93 | GGWP | **1495**
-94 | Wizards | **1495**
-95 | dotpiXels e.V. | **1495**
-96 | Norway.CS | **1492**
-97 | myXMG | **1492**
-98 | über n00bz | **1491**
-99 | AliGon | **1491**
-100 | noMERCY | **1490**
-101 | Key-Preisvergleich.de | **1489**
-102 | unu.AiN | **1488**
-103 | Rasta.B2G | **1488**
-104 | Armata.CS | **1487**
-105 | Pangafett.se | **1487**
-106 | Dobry&Gaming | **1486**
-107 | hiGhrollers | **1486**
-108 | Evolution.CS | **1485**
-109 | Mayhem | **1485**
-110 | PCWteamBACKbrb | **1485**
-111 | duttdutt | **1485**
-112 | ePlay.eps | **1485**
-113 | TheGayMole | **1485**
-114 | Team Alternate.CS | **1485**
-115 | Shazandals | **1484**
-116 | Bravado Gaming | **1484**
-117 | HEAT | **1484**
-118 | TOOMUCHVIDEOGAMES | **1484**
-119 | eXeS eSport | **1483**
-120 | ALSEN | **1483**
-121 | TREBINA | **1482**
-122 | 34united | **1481**
-123 | EnRo GRIFFINS | **1481**
-124 | Team Karma | **1480**
-125 | Isak eSports | **1480**
-126 | Vengeance & Evil | **1480**
-127 | Vexstar | **1479**
-128 | eLevate | **1479**
-129 | All-Stars North America | **1479**
-130 | hello | **1478**
-131 | ACES Female | **1478**
-132 | Team Property.CS | **1478**
-133 | 3DMAX.CS | **1478**
-134 | iNation | **1477**
-135 | THEX | **1477**
-136 | Bosnia and Herzegovina.CS | **1477**
-137 | team.CS | **1477**
-138 | Rhythm | **1476**
-139 | GlobalGaming League | **1476**
-140 | you stay classy | **1475**
-141 | Temp.no | **1474**
-142 | Animosity CS | **1474**
-143 | Back to Uni, Back to Girls | **1474**
-144 | Team KaBuM | **1473**
-145 | mTw.CS | **1473**
-146 | inFAME | **1472**
-147 | 97club | **1472**
-148 | SVETTiGA | **1472**
-149 | webSPELL | **1472**
-150 | KFC B-DAY | **1471**
-151 | Hyphen | **1471**
-152 | Team Russia.CS | **1471**
-153 | DRUCKWELLE eSports e.V. | **1470**
-154 | Expert Gaming | **1470**
-155 | PerilousRAGE | **1469**
-156 | xPerience | **1468**
-157 | Games4u.se | **1468**
-158 | Zbrilo | **1467**
-159 | EasyFix.it | **1467**
-160 | Germany.CS | **1467**
-161 | OHYEA | **1467**
-162 | Bizounours | **1466**
-163 | MnM | **1465**
-164 | VOX EMINOR | **1464**
-165 | naMNam | **1464**
-166 | Space Soldiers Black | **1463**
-167 | ttc | **1462**
-168 | Anima | **1462**
-169 | PB | **1460**
-170 | Cytik eSports | **1460**
-171 | INShock | **1459**
-172 | Rostbratwurst | **1458**
-173 | HeadshotBG.CS | **1458**
-174 | FTW.CS | **1458**
-175 | HybriD | **1458**
-176 | Publiclir.se | **1458**
-177 | EnRo GRIFFINS.EMS | **1457**
-178 | DreamTanks | **1457**
-179 | Job Seekers | **1457**
-180 | Platinium | **1457**
-181 | Epsilon Female | **1456**
-182 | Switzerland.CS | **1456**
-183 | RCTIC eSports.CS | **1456**
-184 | London Conspiracy.CS | **1456**
-185 | Macedonia.CS | **1454**
-186 | POWERHOUSE | **1453**
-187 | Kazakhstan.CS | **1453**
-188 | Infernal Gamerz | **1452**
-189 | The Lone Rangers | **1452**
-190 | Tempo Gaming | **1452**
-191 | Awesome is Nothing | **1452**
-192 | Refuse | **1452**
-193 | Nutty Glock Train | **1451**
-194 | savage | **1451**
-195 | Fnatic 2008 | **1451**
-196 | Flipsid3 Tactics | **1451**
-197 | ColdMind | **1450**
-198 | nAv Gaming.CS | **1450**
-199 | Pow | **1450**
-200 | FaithCS | **1449**
-201 | Wolf | **1449**
-202 | KILLERFISH eSport e.V. | **1448**
-203 | Portugal.CS | **1448**
-204 | Energy eSports | **1447**
-205 | Belarus.CS | **1447**
-206 | Team3V | **1446**
-207 | myKPV.de | **1443**
-208 | PENTA Female | **1442**
-209 | 7GR | **1442**
-210 | Area 51 Gaming | **1442**
-211 | NOD WEB.Gala | **1441**
-212 | NO SIR! | **1441**
-213 | SPÜRHUNDE | **1440**
-214 | dope | **1440**
-215 | Quit | **1439**
-216 | AMaToPu | **1439**
-217 | Team ALTERNATE Female | **1438**
-218 | United Kingdom.CS | **1438**
-219 | thechaps | **1438**
-220 | Geduld | **1436**
-221 | Paranoia eSports | **1434**
-222 | Global Gaming eSports | **1434**
-223 | Art of Cybergame | **1432**
-224 | ELTZ | **1432**
-225 | Mythic | **1430**
-226 | Death.Energy | **1430**
-227 | FM eSports | **1430**
-228 | NorthernGrade | **1429**
-229 | Reason Gaming Female | **1429**
-230 | Virtual Impact | **1429**
-231 | WinOut.NET | **1428**
-232 | Serbia.CS | **1428**
-233 | Joutsenlaulu | **1427**
-234 | Anonymous5 | **1426**
-235 | Hungary.CS | **1424**
-236 | Legacy | **1424**
-237 | SpraydowN | **1423**
-238 | Playing Ducks Female | **1422**
-239 | TBEB | **1422**
-240 | RedWinged | **1422**
-241 | LeiSuRe | **1421**
-242 | Nostalgie | **1421**
-243 | USSR | **1419**
-244 | EYES ON U.CS | **1418**
-245 | MARVEL | **1418**
-246 | ajuri | **1417**
-247 | o4o | **1413**
-248 | Cipangu.GO | **1410**
-249 | LunatiK | **1408**
-250 | Belgium.CS | **1407**
-251 | Manajuma | **1406**
-252 | Make War Not Love | **1400**
-253 | Czech Republic.CS | **1399**
-254 | VexX Gaming eSports | **1397**
-255 | Playing-Ducks | **1395**
-256 | Latvia.CS | **1394**
-257 | ASES | **1378**
-258 | Berzerk | **1377**
-259 | HAXCON | **1372**
-260 | Turkey.CS | **1371**
-261 | eliminacja | **1370**
-262 | OneShot | **1359**
-263 | EVOPLAY | **1358**
-264 | SapphireKelownaDotCom | **1354**
-265 | A-gaming | **1329**
-266 | Reliable | **1325**
-267 | UNNAMED.CS | **1318**
-268 | es4x | **1292**
-269 | OnlineBOTS | **1267**
+62 | 3DMAX.CS | **1527**
+63 | Enigma Gaming | **1526**
+64 | VOLGARE | **1525**
+65 | No Problem! | **1525**
+66 | Ziomki | **1525**
+67 | Aware Gaming | **1525**
+68 | Nothing Personal | **1523**
+69 | Justus Pro | **1523**
+70 | Vination eSports | **1521**
+71 | Team Infused.CS | **1521**
+72 | All-Stars Europe | **1521**
+73 | Outbreak | **1520**
+74 | Girls Generation | **1519**
+75 | 1sh0t | **1519**
+76 | Slovakia.CS | **1515**
+77 | London Conspiracy Female | **1514**
+78 | Adapt | **1514**
+79 | Lemondogs CS | **1514**
+80 | GGWP | **1513**
+81 | Comeback | **1510**
+82 | Black Ravens Ltd | **1510**
+83 | orKs eSports | **1507**
+84 | AlienTech | **1505**
+85 | Recursive eSports | **1505**
+86 | AMNESIA | **1502**
+87 | Team ALTERNATE Female | **1501**
+88 | Ubinited | **1500**
+89 | x6tence | **1499**
+90 | Ukraine.CS | **1499**
+91 | 4andahalfmen | **1499**
+92 | UnWanted | **1498**
+93 | Team Menace.fi | **1498**
+94 | BZSX | **1497**
+95 | DEMGUNZ | **1497**
+96 | ArenaLeague | **1497**
+97 | Wizards | **1495**
+98 | dotpiXels e.V. | **1495**
+99 | Epsilon | **1494**
+100 | Norway.CS | **1492**
+101 | myXMG | **1492**
+102 | über n00bz | **1491**
+103 | AliGon | **1491**
+104 | noMERCY | **1490**
+105 | Rasta.B2G | **1488**
+106 | Armata.CS | **1487**
+107 | Pangafett.se | **1487**
+108 | Dobry&Gaming | **1486**
+109 | hiGhrollers | **1486**
+110 | Evolution.CS | **1485**
+111 | Mayhem | **1485**
+112 | PCWteamBACKbrb | **1485**
+113 | duttdutt | **1485**
+114 | ePlay.eps | **1485**
+115 | TheGayMole | **1485**
+116 | Team Alternate.CS | **1485**
+117 | Shazandals | **1484**
+118 | Bravado Gaming | **1484**
+119 | HEAT | **1484**
+120 | TOOMUCHVIDEOGAMES | **1484**
+121 | eXeS eSport | **1483**
+122 | ALSEN | **1483**
+123 | TREBINA | **1482**
+124 | 34united | **1481**
+125 | EnRo GRIFFINS | **1481**
+126 | Team Karma | **1480**
+127 | Isak eSports | **1480**
+128 | Vengeance & Evil | **1480**
+129 | Vexstar | **1479**
+130 | eLevate | **1479**
+131 | All-Stars North America | **1479**
+132 | hello | **1478**
+133 | ACES Female | **1478**
+134 | Team Property.CS | **1478**
+135 | iNation | **1477**
+136 | THEX | **1477**
+137 | Bosnia and Herzegovina.CS | **1477**
+138 | team.CS | **1477**
+139 | Mousecontrol Female | **1476**
+140 | Rhythm | **1476**
+141 | GlobalGaming League | **1476**
+142 | you stay classy | **1475**
+143 | Temp.no | **1474**
+144 | Animosity CS | **1474**
+145 | Back to Uni, Back to Girls | **1474**
+146 | Team KaBuM | **1473**
+147 | mTw.CS | **1473**
+148 | inFAME | **1472**
+149 | 97club | **1472**
+150 | SVETTiGA | **1472**
+151 | webSPELL | **1472**
+152 | KFC B-DAY | **1471**
+153 | Hyphen | **1471**
+154 | Team Russia.CS | **1471**
+155 | DRUCKWELLE eSports e.V. | **1470**
+156 | Expert Gaming | **1470**
+157 | PerilousRAGE | **1469**
+158 | Team Liquid.CS | **1468**
+159 | xPerience | **1468**
+160 | Games4u.se | **1468**
+161 | EasyFix.it | **1467**
+162 | Germany.CS | **1467**
+163 | OHYEA | **1467**
+164 | Bizounours | **1466**
+165 | MnM | **1465**
+166 | VOX EMINOR | **1464**
+167 | naMNam | **1464**
+168 | Space Soldiers Black | **1463**
+169 | ttc | **1462**
+170 | Anima | **1462**
+171 | Games4u.se Female | **1460**
+172 | PB | **1460**
+173 | Cytik eSports | **1460**
+174 | Madjick Gaming | **1459**
+175 | INShock | **1459**
+176 | Rostbratwurst | **1458**
+177 | HeadshotBG.CS | **1458**
+178 | FTW.CS | **1458**
+179 | HybriD | **1458**
+180 | Publiclir.se | **1458**
+181 | OK2STRONG | **1457**
+182 | EnRo GRIFFINS.EMS | **1457**
+183 | DreamTanks | **1457**
+184 | Job Seekers | **1457**
+185 | Platinium | **1457**
+186 | Epsilon Female | **1456**
+187 | Switzerland.CS | **1456**
+188 | RCTIC eSports.CS | **1456**
+189 | London Conspiracy.CS | **1456**
+190 | Macedonia.CS | **1454**
+191 | POWERHOUSE | **1453**
+192 | Kazakhstan.CS | **1453**
+193 | Infernal Gamerz | **1452**
+194 | The Lone Rangers | **1452**
+195 | Tempo Gaming | **1452**
+196 | Awesome is Nothing | **1452**
+197 | Refuse | **1452**
+198 | Nutty Glock Train | **1451**
+199 | savage | **1451**
+200 | Fnatic 2008 | **1451**
+201 | ColdMind | **1450**
+202 | nAv Gaming.CS | **1450**
+203 | Pow | **1450**
+204 | FaithCS | **1449**
+205 | Wolf | **1449**
+206 | KILLERFISH eSport e.V. | **1448**
+207 | Portugal.CS | **1448**
+208 | Energy eSports | **1447**
+209 | Belarus.CS | **1447**
+210 | myKPV.de | **1443**
+211 | PENTA Female | **1442**
+212 | 7GR | **1442**
+213 | Area 51 Gaming | **1442**
+214 | NOD WEB.Gala | **1441**
+215 | NO SIR! | **1441**
+216 | Key-Preisvergleich.de | **1440**
+217 | SPÜRHUNDE | **1440**
+218 | dope | **1440**
+219 | Quit | **1439**
+220 | AMaToPu | **1439**
+221 | United Kingdom.CS | **1438**
+222 | thechaps | **1438**
+223 | unu.AiN | **1437**
+224 | Geduld | **1436**
+225 | Paranoia eSports | **1434**
+226 | Global Gaming eSports | **1434**
+227 | Zbrilo | **1433**
+228 | Art of Cybergame | **1432**
+229 | ELTZ | **1432**
+230 | Death.Energy | **1430**
+231 | FM eSports | **1430**
+232 | NorthernGrade | **1429**
+233 | Reason Gaming Female | **1429**
+234 | Virtual Impact | **1429**
+235 | WinOut.NET | **1428**
+236 | Serbia.CS | **1428**
+237 | Joutsenlaulu | **1427**
+238 | Anonymous5 | **1426**
+239 | Hungary.CS | **1424**
+240 | Legacy | **1424**
+241 | Team3V | **1423**
+242 | SpraydowN | **1423**
+243 | Playing Ducks Female | **1422**
+244 | TBEB | **1422**
+245 | RedWinged | **1422**
+246 | LeiSuRe | **1421**
+247 | Nostalgie | **1421**
+248 | USSR | **1419**
+249 | Mythic | **1418**
+250 | EYES ON U.CS | **1418**
+251 | MARVEL | **1418**
+252 | ajuri | **1417**
+253 | o4o | **1413**
+254 | Cipangu.GO | **1410**
+255 | LunatiK | **1408**
+256 | Belgium.CS | **1407**
+257 | Manajuma | **1406**
+258 | Make War Not Love | **1400**
+259 | Czech Republic.CS | **1399**
+260 | VexX Gaming eSports | **1397**
+261 | Playing-Ducks | **1395**
+262 | Latvia.CS | **1394**
+263 | ASES | **1378**
+264 | Berzerk | **1377**
+265 | HAXCON | **1372**
+266 | Turkey.CS | **1371**
+267 | eliminacja | **1370**
+268 | OneShot | **1359**
+269 | EVOPLAY | **1358**
+270 | SapphireKelownaDotCom | **1347**
+271 | A-gaming | **1329**
+272 | Reliable | **1325**
+273 | UNNAMED.CS | **1318**
+274 | es4x | **1292**
+275 | OnlineBOTS | **1267**
